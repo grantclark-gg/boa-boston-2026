@@ -4,6 +4,10 @@
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+const execFileAsync = promisify(execFile);
 
 const TOKEN = process.env.WEBFLOW_API_TOKEN;
 if (!TOKEN) {
@@ -15,18 +19,28 @@ const API_BASE = 'https://api.webflow.com/v2';
 const OUT_DIR = path.join(process.cwd(), 'data', 'cms');
 const PAGE_SIZE = 100;
 
+// Shells out to curl instead of using fetch() directly: curl honors the
+// HTTPS_PROXY/https_proxy env vars automatically, which some sandboxed
+// environments require for outbound access, while Node's built-in fetch does not.
 async function api(pathname) {
-  const res = await fetch(`${API_BASE}${pathname}`, {
-    headers: {
-      Authorization: `Bearer ${TOKEN}`,
-      'accept-version': '2.0.0',
-    },
-  });
-  if (!res.ok) {
-    const body = await res.text();
-    throw new Error(`GET ${pathname} -> ${res.status} ${res.statusText}: ${body}`);
+  const url = `${API_BASE}${pathname}`;
+  const { stdout } = await execFileAsync('curl', [
+    '-sS',
+    '-w',
+    '\n%{http_code}',
+    '-H',
+    `Authorization: Bearer ${TOKEN}`,
+    '-H',
+    'accept-version: 2.0.0',
+    url,
+  ]);
+  const idx = stdout.lastIndexOf('\n');
+  const body = stdout.slice(0, idx);
+  const status = Number(stdout.slice(idx + 1).trim());
+  if (status < 200 || status >= 300) {
+    throw new Error(`GET ${pathname} -> ${status}: ${body}`);
   }
-  return res.json();
+  return JSON.parse(body);
 }
 
 function slugify(name) {

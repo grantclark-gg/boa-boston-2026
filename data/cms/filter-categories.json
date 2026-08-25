@@ -1,0 +1,85 @@
+{
+  "collectionId": "69a7f2cc826f1f1e57d1b3b6",
+  "displayName": "Filter Categories",
+  "slug": "filter-categories",
+  "items": [
+    {
+      "id": "69a7f33e96bf31c964d0be0b",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.727Z",
+      "createdOn": "2026-03-04T08:54:22.160Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "all causes",
+        "slug": "all-causes"
+      }
+    },
+    {
+      "id": "69a7f32a7f69d71c927a0ef7",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.718Z",
+      "createdOn": "2026-03-04T08:54:02.491Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "supporting kids & families",
+        "slug": "supporting-kids-families"
+      }
+    },
+    {
+      "id": "69a7f31c896f92b1c55307bf",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.724Z",
+      "createdOn": "2026-03-04T08:53:48.068Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "mental health & wellbeing",
+        "slug": "mental-health-wellbeing"
+      }
+    },
+    {
+      "id": "69a7f30c0297aa90d37e46b0",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.715Z",
+      "createdOn": "2026-03-04T08:53:32.664Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "health & medical research",
+        "slug": "health-medical-research"
+      }
+    },
+    {
+      "id": "69a7f30028cac00198e795d8",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.721Z",
+      "createdOn": "2026-03-04T08:53:20.799Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "disaster support & relief",
+        "slug": "disaster-support-relief"
+      }
+    },
+    {
+      "id": "69a7f2f5cbe1a9287fae72d2",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-03-04T11:23:35.268Z",
+      "lastUpdated": "2026-03-04T11:23:11.712Z",
+      "createdOn": "2026-03-04T08:53:09.170Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "name": "disability support & inclusion",
+        "slug": "disability-support-inclusion"
+      }
+    }
+  ]
+}
