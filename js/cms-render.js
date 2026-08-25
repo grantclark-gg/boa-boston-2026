@@ -1,0 +1,220 @@
+// Renders the Webflow CMS collections exported to data/cms/*.json into the
+// static markup, replacing the dead w-dyn-list templates left by the
+// Webflow export. Must finish before the swiper/filter init scripts run,
+// so it exposes window.__cmsReady for them to await.
+window.__cmsReady = (async function renderCms() {
+  const DATA_BASE = "data/cms";
+
+  async function loadJson(file) {
+    const res = await fetch(`${DATA_BASE}/${file}`);
+    if (!res.ok) throw new Error(`Failed to load ${file}: ${res.status}`);
+    return res.json();
+  }
+
+  function img(field) {
+    return field && field.url ? field.url : null;
+  }
+
+  function setImg(el, field, fallbackAlt) {
+    if (!el) return;
+    const url = img(field);
+    if (url) el.src = url;
+    el.alt = (field && field.alt) || fallbackAlt || "";
+    el.classList.remove("w-dyn-bind-empty");
+  }
+
+  function setText(el, value) {
+    if (!el) return;
+    el.textContent = value || "";
+    el.classList.remove("w-dyn-bind-empty");
+  }
+
+  function setHtml(el, value) {
+    if (!el) return;
+    el.innerHTML = value || "";
+    el.classList.remove("w-dyn-bind-empty");
+  }
+
+  function hideEmptyState(listEl) {
+    const empty = listEl.querySelector(":scope > .w-dyn-empty");
+    if (empty) empty.style.display = "none";
+  }
+
+  // ---- Donations carousel -------------------------------------------------
+  function renderDonations(items) {
+    const list = document.querySelector(".donation_block_wrapper .w-dyn-list");
+    const itemsWrap = list && list.querySelector(".w-dyn-items");
+    const template = itemsWrap && itemsWrap.querySelector(".donation-collection-item");
+    if (!list || !itemsWrap || !template || !items.length) return;
+
+    const built = items.map((item) => {
+      const f = item.fieldData;
+      const node = template.cloneNode(true);
+
+      const videoIframe = node.querySelector(".video_embed iframe");
+      if (videoIframe && f["vimeo-id"]) {
+        videoIframe.src = `https://player.vimeo.com/video/${f["vimeo-id"]}?h=${f["vimeo-player-id"] || ""}&badge=0&autopause=0&player_id=0&app_id=58479`;
+      }
+
+      const slideImgs = node.querySelectorAll(".swiper-img");
+      setImg(slideImgs[0], f["slider-slot-1---image"], f["slider-1-alt-text"]);
+      setImg(slideImgs[1], f["slider-slot-2---image"], f["slider-2-alt-text"]);
+      setImg(slideImgs[2], f["slider-slot-3---image"], f["slider-3-alt-text"]);
+      setImg(slideImgs[3], f["slider-slot-4---image"], f["slider-4-alt-text"]);
+
+      const quoteEls = node.querySelectorAll(".slider-quote-wrapper > div.w-dyn-bind-empty");
+      setText(quoteEls[0], f["slider---quote"]);
+      setText(quoteEls[1], f["slider---quote-author"]);
+      setText(quoteEls[2], f["slider---quote-organisation"]);
+
+      const prevBtn = node.querySelector(".swiper-arrow.is-prev");
+      const nextBtn = node.querySelector(".swiper-arrow.is-next");
+      if (prevBtn && f["slider-arrow-id-left"]) prevBtn.id = f["slider-arrow-id-left"];
+      if (nextBtn && f["slider-arrow-id-right"]) nextBtn.id = f["slider-arrow-id-right"];
+
+      const leadIn = node.querySelector(".donation_profile_block .u-text-lead-in");
+      const heading = node.querySelector(".donation_profile_block h2");
+      const paragraph = node.querySelector(".donation_profile_block .u-text-reg");
+      setText(leadIn, f.foundation);
+      setText(heading, f.name);
+      setText(paragraph, f.paragraph);
+
+      const progressIframe = node.querySelector(".donation_profile_block iframe");
+      if (progressIframe && f["project-id"]) {
+        progressIframe.src = `https://www.givengain.com/widgets/project/raised?id=${f["project-id"]}&style=boa`;
+        progressIframe.title = `Donation progress for ${f.name || ""}`;
+      }
+
+      const cta = node.querySelector(".donation_profile_block .button_cta");
+      if (cta) {
+        cta.textContent = f["cta-text"] || "";
+        cta.href = f["donation-button"] || "#";
+        cta.setAttribute("aria-label", f["cta-aria-label"] || "");
+        if (f["cta-id"]) cta.id = f["cta-id"];
+      }
+
+      return node;
+    });
+
+    itemsWrap.innerHTML = "";
+    built.forEach((node) => itemsWrap.appendChild(node));
+    hideEmptyState(list);
+  }
+
+  // ---- Filter category dropdown -------------------------------------------
+  function renderFilterOptions(items) {
+    const listbox = document.getElementById("cause-listbox");
+    const list = listbox && listbox.querySelector(".w-dyn-list");
+    const itemsWrap = list && list.querySelector(".w-dyn-items");
+    const template = itemsWrap && itemsWrap.querySelector('[role="listitem"]');
+    if (!listbox || !itemsWrap || !template || !items.length) return;
+
+    const built = items.map((item) => {
+      const f = item.fieldData;
+      const node = template.cloneNode(true);
+      const option = node.querySelector('[role="option"]');
+      const label = node.querySelector(".w-dyn-bind-empty");
+      if (option) option.setAttribute("data-filter-value", f.slug || "");
+      setText(label, f.name);
+      return node;
+    });
+
+    itemsWrap.innerHTML = "";
+    built.forEach((node) => itemsWrap.appendChild(node));
+    hideEmptyState(list);
+  }
+
+  // ---- Runner cards + modals ----------------------------------------------
+  function renderRunners(items, categoryById) {
+    const list = document.querySelector(".runner_collection-list-wrapper");
+    const itemsWrap = list && list.querySelector(".runner_collection-list");
+    const template = itemsWrap && itemsWrap.querySelector(".runner_collection-item");
+    if (!list || !itemsWrap || !template || !items.length) return;
+
+    const sorted = items
+      .slice()
+      .sort((a, b) => (a.fieldData["order-number"] || 0) - (b.fieldData["order-number"] || 0));
+
+    const built = sorted.map((item) => {
+      const f = item.fieldData;
+      const node = template.cloneNode(true);
+
+      const openBtn = node.querySelector(".modal_open");
+      const modalWrapper = node.querySelector(".modal-wrapper");
+      if (openBtn) {
+        openBtn.setAttribute("aria-label", f["modal-aria-label"] || "");
+        if (f["modal-id"]) {
+          openBtn.id = `${f["modal-id"]}-trigger`;
+          openBtn.setAttribute("aria-controls", f["modal-id"]);
+        }
+      }
+      if (modalWrapper && f["modal-id"]) modalWrapper.id = f["modal-id"];
+
+      setImg(node.querySelector(".runner_image"), f["thumnail-image"], f["image-alt-text"]);
+      setText(node.querySelector(".runner_text-wrapper .u-text-lead-in"), f["foundation-name"]);
+      setText(node.querySelector(".runner_text-wrapper .u-text-h2"), f.name);
+
+      const progressIframe = node.querySelector(".runner_text-wrapper iframe");
+      if (progressIframe && f["project-id"]) {
+        progressIframe.src = `https://www.givengain.com/widgets/project/raised?id=${f["project-id"]}&style=boa&runner=secondary`;
+        progressIframe.title = `Donation progress for ${f.name || ""}`;
+      }
+
+      const categoryWrap = node.querySelector(".hide.w-dyn-list");
+      const categoryItemsWrap = categoryWrap && categoryWrap.querySelector(".w-dyn-items");
+      const categoryTemplate = categoryItemsWrap && categoryItemsWrap.querySelector("[data-category-slug]");
+      if (categoryItemsWrap && categoryTemplate) {
+        const cats = (f["filter-categories"] || []).map((id) => categoryById.get(id)).filter(Boolean);
+        categoryItemsWrap.innerHTML = "";
+        cats.forEach((cat) => {
+          const catNode = categoryTemplate.cloneNode(true);
+          catNode.setAttribute("data-category-slug", cat.slug || "");
+          catNode.textContent = cat.name || "";
+          catNode.classList.remove("w-dyn-bind-empty");
+          categoryItemsWrap.appendChild(catNode);
+        });
+      }
+
+      setImg(node.querySelector(".modal-image"), f["modal-runner-image"], f["image-alt-text"]);
+      setText(node.querySelector(".modal_intro-text-wrapper .u-text-lead-in"), f["foundation-name"]);
+      setText(node.querySelector(".modal_intro-text-wrapper .u-text-h1"), f.name);
+
+      const modalCta = node.querySelector(".modal_intro-text-wrapper .button_cta");
+      if (modalCta) {
+        modalCta.textContent = f["button-text"] || "";
+        modalCta.href = f["slider-button"] || "#";
+        modalCta.setAttribute("aria-label", f["cta-aria-label"] || "");
+      }
+
+      setHtml(node.querySelector(".modal-rte"), f["modal-paragraph"]);
+
+      const contentImgs = node.querySelectorAll(".modal_content-image");
+      setImg(contentImgs[0], f["modal-image-1"], f["image-alt-text"]);
+      setImg(contentImgs[1], f["modal-image-2"], f["image-alt-text"]);
+
+      return node;
+    });
+
+    itemsWrap.innerHTML = "";
+    built.forEach((node) => itemsWrap.appendChild(node));
+    hideEmptyState(list);
+  }
+
+  try {
+    const [donations, runners, filterCategories] = await Promise.all([
+      loadJson("donations.json"),
+      loadJson("runner.json"),
+      loadJson("filter-categories.json"),
+    ]);
+
+    const categoryById = new Map(
+      filterCategories.items.map((item) => [item.id, item.fieldData])
+    );
+
+    renderFilterOptions(filterCategories.items);
+    renderDonations(donations.items);
+    renderRunners(runners.items, categoryById);
+  } catch (err) {
+    console.error("CMS render failed:", err);
+  }
+})();
