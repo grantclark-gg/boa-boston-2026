@@ -1,0 +1,1479 @@
+{
+  "collectionId": "679a1fae2b0eade016260cfe",
+  "displayName": "Runners",
+  "slug": "runner",
+  "items": [
+    {
+      "id": "6978b691549776d60f62e7fc",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:42:57.660Z",
+      "createdOn": "2026-01-27T12:58:57.154Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "jack-modal",
+        "thumnail-image": {
+          "fileId": "69a05f00536860a8fb9d5e48",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69a05f00536860a8fb9d5e48_BosMarathon_Content%20Card_Jack_385x289.webp",
+          "alt": null
+        },
+        "category-2": "supporting kids & families",
+        "foundation-name": "FamilyAid",
+        "image-alt-text": "Jack running outside in a red long sleeved top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/jack-raising-funds-for-familyaid-boston-114033",
+        "button-text": "Help Jack’s cause",
+        "cta-aria-label": "Help support Jack’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 6,
+        "modal-paragraph": "<p>Troubled by the struggles of Boston's homeless and never one to give in to despair, Jack is running in support of FamilyAid. “They do incredible work in their mission to prevent family homelessness in Greater Boston.” As a Bank of America employee, Jack is proud to give back to his community in a way that makes a positive difference.</p><p>‍</p><p>This spirit of selflessness and giving is what matters most. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b39d5821c5869a5f47c0d",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39d5821c5869a5f47c0d_BosMarathon_Modal_Jack_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b39dbfc4ac853a2a878d6",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39dbfc4ac853a2a878d6_BosMarathon_Modal_Jack_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ebe34989d4aee40d31c67",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ebe34989d4aee40d31c67_jack-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Jack is running to end family homelessness modal",
+        "project-id": "114033",
+        "modal-image-citation": "<p>FamilyAid Website (Homelessness Prevention) dated 2022, <a href=\"https://familyaidboston.org/wp-content/uploads/2025/08/FamilyAid-Digital-2025-Impact-Brochure-for-Site-FINAL-082725.pdf\">https://familyaidboston.org/wp-content/uploads/2025/08/FamilyAid-Digital-2025-Impact-Brochure-for-Site-FINAL-082725.pdf</a></p>",
+        "filter-categories": [
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Jack ran to end family homelessness",
+        "slug": "jack-is-running-to-end-family-homelessness"
+      }
+    },
+    {
+      "id": "6978b5bf706ec5c35d85de37",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-17T07:45:35.457Z",
+      "lastUpdated": "2026-04-17T07:42:52.098Z",
+      "createdOn": "2026-01-27T12:55:27.354Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "carson-modal",
+        "thumnail-image": {
+          "fileId": "6978b597549776d60f62b7ff",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b597549776d60f62b7ff_carson.webp",
+          "alt": null
+        },
+        "category-2": "health & medical research",
+        "foundation-name": "St. Jude Hospital",
+        "image-alt-text": "Carson running outside in a blue puffer jacket.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/carson-raising-funds-for-st-jude-childrens-research-hospital-113776",
+        "button-text": "Help Carson’s cause",
+        "cta-aria-label": "Help support Carson’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 9,
+        "modal-paragraph": "<p>Ever since developing a passion for the organization in college, Carson has been fundraising for St. Jude Children's Research Hospital. Her drive and dedication have carried over into her career as a Senior Financial Advisor at Merrill, continuing to this day. Fresh off running the Bank of America Chicago Marathon, she's channeling her passion for endurance sports into support of St. Jude. Their mission to protect children and their families from the suffering of pediatric cancer, regardless of race, religion, or ability to pay, resonates with her deeply.</p><p>‍</p><p>This is her third marathon, and continues her commitment to the St. Jude cause. Donate by May 15th if you can.</p><p>‍</p>",
+        "modal-runner-image": {
+          "fileId": "698b39eba073be8faa38364c",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39eba073be8faa38364c_BosMarathon_Modal_Carson_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b39f05f5ea60243bb3dee",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39f05f5ea60243bb3dee_BosMarathon_Modal_Carson_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec10ea6131ab5edac604b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec10ea6131ab5edac604b_carson-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Carson is running to end childhood cancer modal",
+        "project-id": "113776",
+        "modal-image-citation": "<p>Items listed here are representative of services and supplies that are part of the treatment and care of children at St. Jude. The cost of each item or service is an approximation, and will vary based on actual costs incurred and individual patient needs.</p>",
+        "filter-categories": [
+          "69a7f30c0297aa90d37e46b0",
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Carson ran to end childhood cancer",
+        "slug": "carson-is-running-to-end-childhood-cancer"
+      }
+    },
+    {
+      "id": "6978b4db549776d60f62924b",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:44:10.191Z",
+      "createdOn": "2026-01-27T12:51:39.484Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "hale-modal",
+        "thumnail-image": {
+          "fileId": "6978b4a4fa281d5ef0a7a62f",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b4a4fa281d5ef0a7a62f_hale.webp",
+          "alt": null
+        },
+        "category-2": "disability support & inclusion",
+        "foundation-name": "Doug Flutie JR. Foundation",
+        "image-alt-text": "Hale running outside in a green beanie and a red long sleeved top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/hale-raising-funds-for-doug-flutie-jr-foundation-for-autism-113252",
+        "button-text": "Help Hale’s cause",
+        "cta-aria-label": "Help support Hale's cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 15,
+        "modal-paragraph": "<p>Hale's experience with endurance races, including the Ironman triathlon, should make him a natural at running the Boston Marathon. But his greatest source of strength comes from his youngest son Jack, who lives with autism. By running for the Flutie Foundation for Autism, Hale will support their mission to care for families and create greater opportunities for inclusion.</p><p>‍</p><p>As a Bank of America employee, the marathon is a unique opportunity to bring together his professional pride, his athletic passion, and his personal commitment to a cause that means everything to him. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b4735080f1e2ed743d73a",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b4735080f1e2ed743d73a_BosMarathon_Modal_Hale_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "69b176c4b109605916915802",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69b176c4b109605916915802_Hale%20Impact%20Card.png",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec11e3c70a05f056442e4",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec11e3c70a05f056442e4_hale-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Hale is running for endurance for autism modal",
+        "project-id": "113252",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f2f5cbe1a9287fae72d2",
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Hale ran for endurance for autism",
+        "slug": "hale-is-running-for-endurance-for-autism"
+      }
+    },
+    {
+      "id": "6978b3f89a3c3241c29ca804",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:42:24.335Z",
+      "createdOn": "2026-01-27T12:47:52.870Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "alana-modal",
+        "thumnail-image": {
+          "fileId": "6978b3df46747b32ee5e9d20",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b3df46747b32ee5e9d20_alana.webp",
+          "alt": null
+        },
+        "category-2": "mental health & wellbeing",
+        "foundation-name": "Healthworks Community Fitness",
+        "image-alt-text": "Alana running outside in a pink long sleeved top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/alana-raising-funds-for-healthworks-community-fitness-110739",
+        "button-text": "Help Alana’s cause",
+        "cta-aria-label": "Help support Alana’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 3,
+        "modal-paragraph": "<p>Even a rare condition characterized by an extra electrical pathway in the heart can't stop Alana from running to support Healthworks Community Fitness. The center provides high-quality fitness opportunities and health education for women and children around Boston. They are especially important in predominantly African-American communities, who face higher risks of cardiovascular disease, high blood pressure, and diabetes.</p><p>‍</p><p>HCF has made thriving in spite of Wolff-Parkinson-White syndrome possible for Alana. Donate by May 15th if you can.<br></p>",
+        "modal-runner-image": {
+          "fileId": "698b475633a908bf02621e91",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b475633a908bf02621e91_BosMarathon_Modal_Alana_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "69b15147f8bda64388379ab5",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69b15147f8bda64388379ab5_Boston%20Updates%20Quote.jpg",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec12bd2798c83cfdeddcf",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec12bd2798c83cfdeddcf_alana-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Alana is running for wellness with no bounds modal",
+        "project-id": "110739",
+        "modal-image-citation": "<p>Healthworks Community Fitness website (Bank of America Boston Marathon Charity Program) dated February 2026.</p>",
+        "filter-categories": [
+          "69a7f31c896f92b1c55307bf"
+        ],
+        "name": "Alana ran for wellness with no bounds",
+        "slug": "alana-is-running-for-wellness-with-no-bounds"
+      }
+    },
+    {
+      "id": "6978b251db3b5399b968b8c2",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:43:45.261Z",
+      "createdOn": "2026-01-27T12:40:49.700Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "shannon-modal",
+        "thumnail-image": {
+          "fileId": "6978b1054a48a695548ae523",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b1054a48a695548ae523_shannon.webp",
+          "alt": null
+        },
+        "category-2": "disability support & inclusion",
+        "foundation-name": "SPECIAL OLYMPICS MASSACHUSETTS",
+        "image-alt-text": "Shannon running outside in a blue jacket wearing a running vest.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/shannon-raising-funds-for-special-olympics-massachusetts-110115",
+        "button-text": "Help Shannon’s cause",
+        "cta-aria-label": "Help support Shannon’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 11,
+        "modal-paragraph": "<p>With the support of Special Olympics Massachusetts, Shannon's daughter Cadence has done things that once seemed unimaginable like scoring a touchdown at Gillette Stadium. Cadence's experience, including friendships gained and lessons learned, have been invaluable for her entire family. And it fuels Shannon's desire to give back to those that helped make it happen.</p><p>‍</p><p>The organization's support has brought Shannon and her family joy for over 12 years, so now she's running to support the organization right back. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b47708734df3a963ecabc",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b47708734df3a963ecabc_BosMarathon_Modal_Shannon_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b477884de8c08026a2e0f",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b477884de8c08026a2e0f_BosMarathon_Modal_Shannon_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec13a19788e33636bde09",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec13a19788e33636bde09_shannon-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Shannon is running to redefine what's possible modal",
+        "project-id": "110115",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f2f5cbe1a9287fae72d2",
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Shannon ran to redefine what's possible",
+        "slug": "shannon-is-running-to-redefine-whats-possible"
+      }
+    },
+    {
+      "id": "6978aea330b6d852b1fe8ee7",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:43:39.379Z",
+      "createdOn": "2026-01-27T12:25:07.070Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "chazz-modal",
+        "thumnail-image": {
+          "fileId": "69a05f1a8296da23a2666240",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69a05f1a8296da23a2666240_BosMarathon_Content%20Card_Chazz_385x289.webp",
+          "alt": null
+        },
+        "category-2": "supporting kids & families",
+        "foundation-name": "Camp Harbor View",
+        "image-alt-text": "Chazz running outside with a red and yellow Adidas track top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/chazz-raising-funds-for-camp-harbor-view-113658",
+        "button-text": "Help Chazz’s cause",
+        "cta-aria-label": "Help support Chazz’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 10,
+        "modal-paragraph": "<p>As a child, Camp Harbor View provided a safe space where Chazz was able to discover his strength and skill. Thanks in no small part to their support, Chazz is now a teacher at Boston Prep and a graduate student at Harvard. So he's passionate about Camp Harbor View's year-round programs help support kids in historically marginalized communities across Boston.</p><p>‍</p><p>Now that he's an adult in a position to help, Chazz is running to support the programs that did so much to support him. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b47941123744e5e21ba5f",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b47941123744e5e21ba5f_BosMarathon_Modal_Chazz_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b47bf9b1571d8c32593a4",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b47bf9b1571d8c32593a4_BosMarathon_Modal_Chazz_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec14d4072136d8f0da219",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec14d4072136d8f0da219_chazz-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Chazz is running for opportunities for every kid modal",
+        "project-id": "113658",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Chazz ran for opportunities for every kid",
+        "slug": "chazz-is-running-for-opportunities-for-every-kid"
+      }
+    },
+    {
+      "id": "6978a346fd6928758a54fb45",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-17T07:45:35.457Z",
+      "lastUpdated": "2026-04-17T07:45:21.620Z",
+      "createdOn": "2026-01-27T11:36:38.041Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "michael-modal",
+        "thumnail-image": {
+          "fileId": "6978a33e0927514e57e9294e",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978a33e0927514e57e9294e_michael.webp",
+          "alt": null
+        },
+        "category-2": "disability support & inclusion",
+        "foundation-name": "The Play Brigade",
+        "image-alt-text": "Michael and Theresa running outside together.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/michael-raising-funds-for-the-play-brigade-110766",
+        "button-text": "Help Michael & Theresa’s cause",
+        "cta-aria-label": "Help Michael & Theresa’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 7,
+        "modal-paragraph": "<p>As a child, Michael was bullied for being blind. This instilled in him a refusal to be defined by disability and a determination to participate in a world not always designed with him in mind. He learned guitar at the age of five and has spent his life challenging barriers created by environment, not ability.</p><p>‍</p><p>Michael, a blind musician and father, began running marathons in 2019 to show his children, and others with disabilities, that barriers can be challenged when access and support exist. His running demonstrates what becomes possible when disability inclusion is intentional and prioritized.</p><p>‍</p><p>This year, he’s running the Boston Marathon with his sighted guide, Theresa, in support of The Play Brigade, a charity that removes barriers and expands access so people with disabilities can fully participate in all aspects of community life. Donate by May 15th if you can.</p><p>‍</p>",
+        "modal-runner-image": {
+          "fileId": "698b480a47a3cce96420e0d0",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b480a47a3cce96420e0d0_BosMarathon_Modal_Michael_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b4811060572d29bc2ec8b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b4811060572d29bc2ec8b_BosMarathon_Modal_Michael_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec176698fe26c832235ca",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec176698fe26c832235ca_michael_theresa-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Michael & Theresa are running to make life extraordinary modal",
+        "project-id": "115261",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f2f5cbe1a9287fae72d2",
+          "69a7f32a7f69d71c927a0ef7"
+        ],
+        "name": "Michael & Theresa raced to expand access",
+        "slug": "michael-theresa-are-running-to-make-life-extraordinary"
+      }
+    },
+    {
+      "id": "6978a2562c7a21f24fffca35",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:43:13.352Z",
+      "createdOn": "2026-01-27T11:32:38.545Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "thomas-modal",
+        "thumnail-image": {
+          "fileId": "6978a1c23c95ea3404396525",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978a1c23c95ea3404396525_tom.webp",
+          "alt": null
+        },
+        "category-2": "disaster support & relief",
+        "foundation-name": "American Red Cross",
+        "image-alt-text": "Tom standing outside with his arms crossed in a red Adidas jacket.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/thomas-raising-funds-for-american-red-cross-of-massachusetts-112283",
+        "button-text": "Help Tom's cause",
+        "cta-aria-label": "Help support Tom's cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 8,
+        "modal-paragraph": "<p>For years, Tom was a blood donor in support of the American Red Cross. After his Stage 4 cancer diagnosis and treatment put an end to the days of donating his blood, he continues his mission as a charity runner. This Boston Marathon will be his fourth running with cancer, and his 780th marathon overall, adding yet another chapter to the journey he chronicled in a book.</p><p>‍</p><p>Tom's unrelenting drive to make a difference in the lives of others serves as an inspiration to us all. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b481e3607eda2dbe5ae51",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b481e3607eda2dbe5ae51_BosMarathon_Modal_Tom_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b386207e43414ea7b7b81",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b386207e43414ea7b7b81_BosMarathon_Modal_Tom_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec1852996dd32ceb401cc",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec1852996dd32ceb401cc_thomas-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Tom is running to help when it matters most modal",
+        "project-id": "112283",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f30028cac00198e795d8"
+        ],
+        "name": "Tom ran to help when it matters most",
+        "slug": "thomas-is-running-to-help-when-it-matters-most"
+      }
+    },
+    {
+      "id": "6978a1a13d24b9fcda86420f",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:42:39.161Z",
+      "createdOn": "2026-01-27T11:29:37.759Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "alethia-modal",
+        "thumnail-image": {
+          "fileId": "6978a18435c186a1b609209b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978a18435c186a1b609209b_alethia.webp",
+          "alt": null
+        },
+        "category-2": "mental health & wellbeing",
+        "foundation-name": "BLACK GIRLS RUN! FOUNDATION",
+        "image-alt-text": "Alethia running outside in a pink top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/alethia-raising-funds-for-black-girls-run-foundation-110098",
+        "button-text": "Help Alethia’s cause",
+        "cta-aria-label": "Help support Alethia’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 1,
+        "modal-paragraph": "<p>Even though arthritis led her to a double hip replacement, Alethia refuses to let her dream of running the Boston Marathon fade away. In fact, this year's Boston Marathon® presented by Bank of America, is her 20th marathon overall, and her first since her surgery. She’s running to support Black Girls RUN! Foundation, a foundation dedicated to empowering women's success, regardless of where their journey begins. Alethia's determination embodies the organization's mission to show women that with resources and encouragement, any goal is achievable.</p><p>‍</p><p>Alethia's never-quit spirit is what Bank of America's support for charity runners is all about. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b3881cd13e1ce81560cd3",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3881cd13e1ce81560cd3_BosMarathon_Modal_Alethia_584x550.jpg",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b3871b0e06f757f61c7db",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3871b0e06f757f61c7db_BosMarathon_Modal_Alethia_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec19474a7042e08d349ed",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec19474a7042e08d349ed_alethia-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Alethia is running to empower women everywhere modal",
+        "project-id": "110098",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f31c896f92b1c55307bf"
+        ],
+        "name": "Alethia ran to empower women everywhere",
+        "slug": "alethia-is-running-to-empower-women-everywhere"
+      }
+    },
+    {
+      "id": "6978a01ac6c1aff0fd3427d5",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:42:51.807Z",
+      "createdOn": "2026-01-27T11:23:06.303Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "matt-modal",
+        "thumnail-image": {
+          "fileId": "69789e8d995f0f941ef92808",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69789e8d995f0f941ef92808_matt.webp",
+          "alt": null
+        },
+        "category-2": "disability support & inclusion",
+        "foundation-name": "Heather Abbott Foundation",
+        "image-alt-text": "Matthew training outside in a green running top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/matt-raising-funds-for-the-heather-abbott-foundation-110701",
+        "button-text": "Help Matthew's cause",
+        "cta-aria-label": "Help support Mattew's cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 5,
+        "modal-paragraph": "<p>After losing a leg and breaking two vertebrae in a motorcycle accident, a proper prosthesis was out of reach for Matthew. That is, until the Heather Abbott Foundation helped him get the artificial leg he needed. He's now a proud firefighter and advocate for his fellow amputees.</p><p>‍</p><p>By rising to the challenge of the Boston Marathon, Matthew and his coach intend to show the world what amputees are capable of. Their efforts will provide funding for the prosthetics others need in order to thrive. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b3893b57942d2c5e11c99",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3893b57942d2c5e11c99_BosMarathon_Modal_Matthew_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b38976196cad9ee8dfb99",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b38976196cad9ee8dfb99_BosMarathon_Modal_Matthew_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec1ae892be440740db32e",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec1ae892be440740db32e_matthew-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Matthew is running to smash limits modal",
+        "project-id": "110701",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f2f5cbe1a9287fae72d2"
+        ],
+        "name": "Matthew ran to smash limits",
+        "slug": "matt-is-running-to-smash-limits"
+      }
+    },
+    {
+      "id": "69789e3a5022b2b06d3ae879",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:43:57.378Z",
+      "createdOn": "2026-01-27T11:15:06.453Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "will-modal",
+        "thumnail-image": {
+          "fileId": "69789da43c95ea3404387676",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69789da43c95ea3404387676_will.webp",
+          "alt": null
+        },
+        "category-2": "mental health & wellbeing",
+        "foundation-name": "Home Base",
+        "image-alt-text": "Will running outside in a green Adidas top.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/william-raising-funds-for-massachusetts-general-hospital-109927",
+        "button-text": "Help Will’s cause",
+        "cta-aria-label": "Help support Will’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 13,
+        "modal-paragraph": "<p>As a former Army Medevac Blackhawk pilot, Will has experienced firsthand the toll that war takes on both the body and the mind. His experiences after deployment motivate him to help fellow veterans know they're not forgotten. He's running for Home Base, the program that helped Will process his wartime experiences and move past suffering in silence. The compassion, understanding, and nonjudgmental care Will received reminded him that healing is possible.</p><p>‍</p><p>Running for charity allows Will to give back to the program that helped him rebuild his life and honor the memory of those who never got the chance to do the same. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b38ce216d94858b24c88d",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b38ce216d94858b24c88d_BosMarathon_Modal_Will_584x550.jpg",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b38d3b0e06f757f61dd4e",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b38d3b0e06f757f61dd4e_BosMarathon_Modal_Will_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec1c179dbaf1b257f34d8",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec1c179dbaf1b257f34d8_will-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Will is running to heal veterans' invisible wounds modal",
+        "project-id": "109927",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f31c896f92b1c55307bf"
+        ],
+        "name": "Will ran to heal Veterans’ invisible wounds",
+        "slug": "will-is-running-to-heal-veterans-invisible-wounds"
+      }
+    },
+    {
+      "id": "69789ce16e47c9263e634662",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:42:44.054Z",
+      "createdOn": "2026-01-27T11:09:21.403Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "hilary-modal",
+        "thumnail-image": {
+          "fileId": "69a05ee0ef2b2d63eb2410bb",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69a05ee0ef2b2d63eb2410bb_BosMarathon_Content%20Card_Hilary_385x289.webp",
+          "alt": null
+        },
+        "category-2": "health & medical research",
+        "foundation-name": "Dana-Farber Cancer Institute",
+        "image-alt-text": "Hillary running outside in training.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/hilary-raising-funds-for-dana-farber-cancer-institute-115601",
+        "button-text": "Help Hilary’s cause",
+        "cta-aria-label": "Help support Hilary’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 4,
+        "modal-paragraph": "<p>This isn't Hilary's first time running the Boston Marathon. The year of the Boston Marathon bombing, she didn't cross the finish line, but she did lead other runners to safety. She's also beaten cancer twice, overcoming both pediatric leukemia and breast cancer. As a result, Hilary says she's \"operating on borrowed time.\" And she intends to do everything in her power to fight against cancer.</p><p>‍</p><p>This will be her 15th marathon running in support of Dana-Farber Cancer Institute. Hilary's goal is to bring her total contribution to $350,000. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b393fd20a1242438223e7",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b393fd20a1242438223e7_BosMarathon_Modal_Hilary_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b3943068aa08864f1421b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3943068aa08864f1421b_BosMarathon_Modal_Hilary_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "698b39496a8ba3cee551a8df",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39496a8ba3cee551a8df_BosMarathon_Bib%20Card_Hilary_468x400.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Hilary is running for hopeful futures even with cancer modal",
+        "project-id": "115601",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f30c0297aa90d37e46b0"
+        ],
+        "name": "Hilary ran for hopeful futures, even with cancer",
+        "slug": "hilary-is-running-for-hopeful-futures-even-with-cancer"
+      }
+    },
+    {
+      "id": "69789bd0a281c6582c178e58",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:44:02.931Z",
+      "createdOn": "2026-01-27T11:04:48.369Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "chris-modal",
+        "thumnail-image": {
+          "fileId": "69789b2cab8848b74440b2a1",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69789b2cab8848b74440b2a1_chris.webp",
+          "alt": null
+        },
+        "category-2": "mental health & wellbeing",
+        "foundation-name": "Herren Project",
+        "image-alt-text": "Chris Herren running outside with his wife Heather.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/chris-raising-funds-for-herren-project-112194",
+        "button-text": "Help Chris's cause",
+        "cta-aria-label": "Help support Chris's cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 14,
+        "modal-paragraph": "<p>Chris’s battle with addiction shattered a life that looked like a dream. From the highs of playing in the NBA to lows few could imagine, Chris has found his way. His long-term recovery began in 2008, and he ran his first charity marathon in 2014. To help others learn the skills they need to pursue recovery from drugs and alcohol, Chris started Herren Project. He's running this year's marathon with his co-founder and wife Heather.</p><p>‍</p><p>Chris cannot express through words what it means to be able to run the Boston Marathon for charity. To him, it represents where purpose meets second chances. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b3964eb54708e019191af",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3964eb54708e019191af_BosMarathon_Modal_Chris_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b39697ac93fb8d561f818",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39697ac93fb8d561f818_BosMarathon_Modal_Chris_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec1e103371db025b4fdee",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec1e103371db025b4fdee_chris-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Chris is running to help others recover together modal",
+        "project-id": "112194",
+        "modal-image-citation": "<p>Herren Project’s FY25 internal program budgets, average cost per participant and per group, and internal modeling of family and loved-one impact informed by national research.</p>",
+        "filter-categories": [
+          "69a7f31c896f92b1c55307bf"
+        ],
+        "name": "Chris ran to help others recover together",
+        "slug": "chris-is-running-to-help-others-recover-together"
+      }
+    },
+    {
+      "id": "697891472bf96c79bff12b43",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-17T07:45:35.457Z",
+      "lastUpdated": "2026-04-17T07:45:28.357Z",
+      "createdOn": "2026-01-27T10:19:51.178Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "keira-modal",
+        "thumnail-image": {
+          "fileId": "6978905090de27375139ebd4",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978905090de27375139ebd4_keira.webp",
+          "alt": null
+        },
+        "category-2": "health & medical research",
+        "foundation-name": "Massachusetts General Hospital",
+        "image-alt-text": "Keira running outside in a pink jacket.",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/keira-raising-funds-for-massachusetts-general-hospital-112159",
+        "button-text": "Help Keira’s cause",
+        "cta-aria-label": "Help support Keira’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 2,
+        "modal-paragraph": "<p>At six years old, Keira met a real-life superhero; the charity runner who was running in her honor at the Boston Marathon. At the time, Keira was undergoing treatment for non-Hodgkin’s lymphoma at Massachusetts General Hospital. She remembers thinking, “When I’m healthy, I want to do the same for another child going through their battle with cancer.” Now, she's following through.</p><p>‍</p><p>Keira ran for that little girl she used to be, for the care team that saved her, and for the children currently fighting their own battles with cancer. Donate by May 15th if you can.<br></p>",
+        "modal-runner-image": {
+          "fileId": "698b39808b2cd2192f450c85",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39808b2cd2192f450c85_BosMarathon_Modal_Keira_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "698b3986068aa08864f15469",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b3986068aa08864f15469_BosMarathon_Modal_Keira_Impact%20Card_400x400.webp",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec1fb32dd898ed80d6726",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec1fb32dd898ed80d6726_keira-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Keira is running to bring hope for pediatric cancer modal",
+        "project-id": "112159",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f30c0297aa90d37e46b0"
+        ],
+        "name": "Keira ran to provide hope for pediatric cancer",
+        "slug": "keira-is-running-to-bring-hope-for-pediatric-cancer"
+      }
+    },
+    {
+      "id": "69788f78ba4c414fdc10ba29",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:48:32.871Z",
+      "lastUpdated": "2026-04-16T09:46:15.890Z",
+      "createdOn": "2026-01-27T10:12:08.611Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "modal-id": "matt-lucas-modal",
+        "thumnail-image": {
+          "fileId": "69788e60200f536de9f4f32b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69788e60200f536de9f4f32b_mattandlucas.webp",
+          "alt": null
+        },
+        "category-2": "disability support & inclusion",
+        "foundation-name": "Matt Brown Foundation",
+        "image-alt-text": "Matt & Lucas are running for a better tomorrow",
+        "slider-paragraph": null,
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/matt-raising-funds-for-matt-brown-foundation-inc-114470",
+        "button-text": "Help Matt & Lucas’s cause",
+        "cta-aria-label": "Help support Matt & Lucas’s cause (opens in a new tab)",
+        "learn-more-text": null,
+        "order-number": 12,
+        "modal-paragraph": "<p>After a high school hockey game left him paralyzed from a spinal cord injury, Matt Brown didn't let it squelch his determination. Matt and his family friend Lucas Carr have been competing in marathons as a duo ever since. The Brown family has even built a foundation of their own that provides accessible vehicles, home modifications, and essential equipment for those who need them.</p><p>‍</p><p>Supporting their run helps those who advocate and equip those facing paralysis get back to a life with better days ahead. Donate by May 15th if you can.</p>",
+        "modal-runner-image": {
+          "fileId": "698b39b39551f72a3fc483b3",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/698b39b39551f72a3fc483b3_BosMarathon_Modal_Matt%20Lucas_584x550.webp",
+          "alt": null
+        },
+        "modal-image-1": {
+          "fileId": "69aaeec2c86e2ae5a102913b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/69aaeec2c86e2ae5a102913b_BosMarathon_Modal_Matt%20Lucas_Impact%20Card_400x400.jpg",
+          "alt": null
+        },
+        "modal-image-2": {
+          "fileId": "699ec2048e07f7ec9ddee39f",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699ec2048e07f7ec9ddee39f_matt_and_lucas-bib.webp",
+          "alt": null
+        },
+        "modal-aria-label": "Open Matt & Lucas are running for a better tomorrow modal",
+        "project-id": "114470",
+        "modal-image-citation": null,
+        "filter-categories": [
+          "69a7f2f5cbe1a9287fae72d2"
+        ],
+        "name": "Matt & Lucas raced for a better tomorrow",
+        "slug": "matt-lucas-are-racing-for-a-better-tomorrow"
+      }
+    },
+    {
+      "id": "67b206641aeddab513516cf1",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-01-27T10:12:43.034Z",
+      "createdOn": "2025-02-16T15:38:12.377Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "67b20d3fdb0bda26bd3d4e58",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/67b20d3fdb0bda26bd3d4e58_isabelle.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": "Matt Brown Foundation",
+        "image-alt-text": "Isabelle Fournier training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Isabelle ran to honor her younger sister, Annika, who was born with cerebral palsy. Through her race, she aimed to raise awareness and support for the Hoyt Foundation, empowering people with disabilities to live fuller lives.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/isabelle-raising-funds-for-the-hoyt-foundation-inc-85074",
+        "button-text": "Give to Isabelle",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 19,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": null,
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Isabelle F.",
+        "slug": "isabelle"
+      }
+    },
+    {
+      "id": "67b2062ca75bdf762e7828c6",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-01-27T10:12:49.925Z",
+      "createdOn": "2025-02-16T15:37:16.886Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dce701188c728aba8e06",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dce701188c728aba8e06_Kelly_D_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": "disability support and inclusion",
+        "foundation-name": "Mass General",
+        "image-alt-text": "Kelly Dwyer training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "After her mother survived sudden cardiac arrest, Kelly ran for Boston MedFlight, which provided life-saving transport. Kelly supports their work to give others a fighting chance in life-threatening situations.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/kelly-raising-funds-for-new-england-life-flight-dba-boston-medflight-85407",
+        "button-text": "Give to Kelly",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 18,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": null,
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Kelly D.",
+        "slug": "kelly"
+      }
+    },
+    {
+      "id": "67b205dfcbe620c976968c47",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-04-16T09:44:16.087Z",
+      "createdOn": "2025-02-16T15:35:59.898Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dcf67ff844048cd69f4d",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dcf67ff844048cd69f4d_David_Jocelyn_M_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": "disaster support and relief",
+        "foundation-name": "Herren Project",
+        "image-alt-text": "Dave and Jocelyn training outdoors for the Boston Marathon. Support their fundraising journey with the Bank of America.",
+        "slider-paragraph": "David and his daughter, Jocelyn, ran for Pine Street Inn to help end homelessness in Boston. They’re raising funds to serve over 6,000 people facing homelessness in the area. Donate by May 15th if you can.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/jocelyn-raising-funds-for-pine-street-inn-89180",
+        "button-text": "Give to David and Jocelyn",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 17,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open David & Jocelyn M. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "David & Jocelyn M.",
+        "slug": "david-jocelyn"
+      }
+    },
+    {
+      "id": "67b2058496f0dbcc96919e7d",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.961Z",
+      "createdOn": "2025-02-16T15:34:28.287Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dd0714ed4baced1d907e",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dd0714ed4baced1d907e_Owen_N_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": "health and medical research",
+        "foundation-name": "Dana Farber Foundation",
+        "image-alt-text": "Owen Nipoti training on an indoor track for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Owen ran the Boston Marathon in honor of his uncle, who received a kidney transplant at Mass General Hospital in 2023, and in memory of his grandmother, who also received treatment there. He ran to raise funds for the incredible caregivers at Mass General.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/owen-raising-funds-for-massachusetts-general-hospital-88205",
+        "button-text": "Give to Owen",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 16,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Owen N. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Owen N.",
+        "slug": "owen"
+      }
+    },
+    {
+      "id": "67b205441547eab50105aa36",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.966Z",
+      "createdOn": "2025-02-16T15:33:24.477Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dd18e14f0cb8d00149e0",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dd18e14f0cb8d00149e0_Alana_B_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": "mental health and wellbeing",
+        "foundation-name": "Heather Abbott Foundation",
+        "image-alt-text": "Alana Barrett training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Alana ran for the Alzheimer’s Association in honor of her mother, living with the disease for over 10 years. She's raising money for research, hoping to find the first survivor, and to support families affected by Alzheimer's.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/alana-raising-funds-for-alzheimers-association-manh-chapter-86678",
+        "button-text": "Give to Alana",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 15,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Alana B. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Alana B.",
+        "slug": "alana"
+      }
+    },
+    {
+      "id": "67b204f4a63610ec692a03ce",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-01-27T10:13:19.532Z",
+      "createdOn": "2025-02-16T15:32:04.580Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dd24e040491bb0cc5ec2",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dd24e040491bb0cc5ec2_Diego_P_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": "supporting kids and families",
+        "foundation-name": null,
+        "image-alt-text": "Diego Peña Herrera training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Diego ran his first marathon for Spoonfuls, an organization fighting food waste and food insecurity. With his background in hospitality, he’s committed to nourishing his community and supporting food distribution efforts.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/diego-raising-funds-for-spoonfuls-89093",
+        "button-text": "Give to Diego",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 14,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": null,
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Diego P.",
+        "slug": "diego"
+      }
+    },
+    {
+      "id": "67b204acec0db3ad377ef0c6",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-01-27T10:13:27.797Z",
+      "createdOn": "2025-02-16T15:30:52.951Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dd3384cb6fefe43152ef",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dd3384cb6fefe43152ef_Hope_H_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Hope Hanley training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Hope suffered a stroke at 19 while unknowingly pregnant. Both she and her daughter survived, and Hope made a full recovery. To mark the 20th anniversary of her stroke, and she ran for Tedy’s Team® to honor the strength they both share.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/hope-raising-funds-for-tedys-team-86808",
+        "button-text": "Give to Hope",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 13,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": null,
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Hope H.",
+        "slug": "hope"
+      }
+    },
+    {
+      "id": "67b204609a4f36b34d796226",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.960Z",
+      "createdOn": "2025-02-16T15:29:36.975Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dd43dbb53bd2d7e19906",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dd43dbb53bd2d7e19906_Sanjana_C_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Sanjana Chandak training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Sanjana ran her first marathon for Cradles to Crayons, which helps children facing clothing insecurity. She’s inspired to serve others and hopes to pass on her passion for community service to her own children.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/sanjana-raising-funds-for-cradles-to-crayons-90605",
+        "button-text": "Give to Sanjana",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 12,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Sanjana C. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Sanjana C.",
+        "slug": "sanjana"
+      }
+    },
+    {
+      "id": "67b20419c733cd8240d000c7",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-01-27T10:13:49.890Z",
+      "createdOn": "2025-02-16T15:28:25.189Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808ddc99302da7f08b4f758",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808ddc99302da7f08b4f758_Matt_D_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Matt Duggan training on an indoor track for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Eight years sober, Matt ran for Herren Project, which helped him regain his life. Long-distance running supports his recovery, mental health and well-being. Now, Matt is dedicated to giving back.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/matt-raising-funds-for-herren-project-85715",
+        "button-text": "Give to Matt",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 11,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": null,
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Matt D.",
+        "slug": "matt"
+      }
+    },
+    {
+      "id": "67b203c7a831f37c94e046c3",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.964Z",
+      "createdOn": "2025-02-16T15:27:03.173Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808dddae45bcaceac82bf8d",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808dddae45bcaceac82bf8d_Sandeep_C_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Sandeep Chakavarthy training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "As a nurse at Boston Medical Center, Sandeep ran to make urban centers more health equitable. His run helps the hospital address food insecurity, job access, and health inequities in underserved communities.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/sandeep-raising-funds-for-boston-medical-center-86963",
+        "button-text": "Give to Sandeep",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 10,
+        "modal-paragraph": "<p id=\"\">Lorem ipsum dolor sit amet consectetur. Turpis habitasse massa sed scelerisque et sit lacus id et. Tempor neque facilisi interdum duis leo amet turpis elit volutpat. Ultrices dolor et semper nunc augue egestas vel. Tellus tellus fermentum a nulla ut leo. Arcu tellus sit consectetur aliquet. Purus sed orci donec cursus sed non neque aenean. Enim mi varius enim morbi eget natoque urna fermentum.</p><p>‍</p><p id=\"\">Elit leo eu vitae quisque arcu bibendum in. Velit neque id tempus pulvinar. Ut amet tempor sed natoque at mauris purus sit. Pellentesque arcu id pulvinar nulla felis laoreet nibh id. Nec augue rhoncus lacus diam enim turpis magna cursus. Sit metus vitae integer nunc id maecenas nunc lacinia. Ac magna libero enim arcu nunc. Tellus et libero eu quis. Tempus orci varius lorem elit laoreet ac justo sed eleifend. Turpis bibendum facilisis sit vulputate nunc lectus leo. Non enim sit sagittis risus non enim mattis tristique. Eu adipiscing at ullamcorper sed mauris.</p>",
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Sandeep C. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Sandeep C.",
+        "slug": "sandeep"
+      }
+    },
+    {
+      "id": "67b20366f6a7f66e59e6fd9a",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.957Z",
+      "createdOn": "2025-02-16T15:25:26.385Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808ddece83136e6c5092a00",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808ddece83136e6c5092a00_Kaylee_W_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Kaylee Wallace training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "At seven years old, Kaylee began her fundraising journey for Boston Children’s Hospital with a lemonade stand. She ran to support the hospital and her patient partner, who was born without a spleen.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/kaylee-raising-funds-for-boston-childrens-hospital-94895",
+        "button-text": "Give to Kaylee",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 9,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Kaylee W. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Kaylee W.",
+        "slug": "kaylee"
+      }
+    },
+    {
+      "id": "67b2033389549255c8262c40",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.967Z",
+      "createdOn": "2025-02-16T15:24:35.085Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808ddfd5564178cc11b5af0",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808ddfd5564178cc11b5af0_Onajite_O_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Onajite Okotogo training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "At a young age, Onajite had a severe eye injury. Due to lack of proper medical care, she became visually impaired and eventually partially blind. She ran for Team With A Vision, giving people with blindness or low vision the resources to live independently.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/onajite-raising-funds-for-massachusetts-association-for-the-blind-and-visually-impaired-86297",
+        "button-text": "Give to Onajite",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 8,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Onajite O. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Onajite O.",
+        "slug": "onajite"
+      }
+    },
+    {
+      "id": "67b202e99a4f36b34d785f21",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.952Z",
+      "createdOn": "2025-02-16T15:23:21.521Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de0f6234b92b57b58c3b",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de0f6234b92b57b58c3b_Irena_K_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Irena King training on an indoor track for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "As survivors of traumatic injuries, Irena and her family have experienced the long road to rehabilitation and healing. Inspired by her family’s strength, Irena ran for the Brigham Stepping Strong Team to raise funds for trauma research, care, prevention, and recovery.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/irena-raising-funds-for-brigham-and-womens-hospital-95019",
+        "button-text": "Give to Irena",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 7,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Irena K. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Irena K.",
+        "slug": "irena"
+      }
+    },
+    {
+      "id": "67a27c8c3fac47d6ab40186a",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.963Z",
+      "createdOn": "2025-02-04T20:46:04.229Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de29a44db86148ca06fc",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de29a44db86148ca06fc_Christy_F_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Christy Frisoni training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Christy ran for St. Jude Children’s Research Hospital in memory of her cousin Andy who was treated by the organization. His care and support for their family came at no cost and now she strives to raise funds to support their mission to help others.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/christy-raising-funds-for-st-jude-childrens-research-hospital-88543",
+        "button-text": "Give to Christy",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 1,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Christy F. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Christy F.",
+        "slug": "christy"
+      }
+    },
+    {
+      "id": "67a27c8cc004505f61d46c67",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.958Z",
+      "createdOn": "2025-02-04T20:46:04.218Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de3575155478b5f2c6e4",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de3575155478b5f2c6e4_Conrad_M_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Conrad Miller-Fabregas training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Conrad, who has autism, ran for Special Olympics Massachusetts to empower people with developmental and intellectual disabilities. Running the Boston Marathon was his way of giving back to a cause that shaped his life. ",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/conrad-raising-funds-for-special-olympics-massachusetts-86919",
+        "button-text": "Give to Conrad",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 2,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Conrad M. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Conrad M.",
+        "slug": "conrad"
+      }
+    },
+    {
+      "id": "67a27c8c2ae10806f8438a13",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.969Z",
+      "createdOn": "2025-02-04T20:46:04.210Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de461a9357503b0d3d81",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de461a9357503b0d3d81_Alex_C_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Alex Cucchi training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Alex ran for the Doug Flutie, Jr. Foundation in honor of his brother Thomas. Last year, he and his wife raised over $80,000 for autism acceptance. Alex’s mission is to support families impacted by autism.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/alex-raising-funds-for-doug-flutie-jr-foundation-for-autism-94107",
+        "button-text": "Give to Alex",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 3,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Alex C. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Alex C.",
+        "slug": "alex"
+      }
+    },
+    {
+      "id": "679a1fdfdc99f708938933e1",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.954Z",
+      "createdOn": "2025-01-29T12:32:31.670Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "67bc15c4dfbd0ca783ef6686",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/67bc15c4dfbd0ca783ef6686_Tanisha_T_748x440.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Tanisha Tate training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "After being diagnosed with hypertension, obesity, and depression, Tanisha sought help from Healthworks Community Fitness. She improved her health with fitness and ran to inspire other women of color to do the same.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/tanisha-raising-funds-for-healthworks-community-fitness-88147",
+        "button-text": "Give to Tanisha",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 4,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Tanisha T. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Tanisha T.",
+        "slug": "tanisha"
+      }
+    },
+    {
+      "id": "679a1fdfdc99f708938933df",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.955Z",
+      "createdOn": "2025-01-29T12:32:31.670Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de63e68e74735fac342f",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de63e68e74735fac342f_Rodney_S_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Rodney Smith training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "slider-paragraph": "Rodney’s wife passed away from ovarian cancer in 2020, he ran to honor her memory. He’s motivated by her wish for him to get healthy for their daughter. His Boston Marathon was for National Ovarian Cancer Coalition.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/rodney-raising-funds-for-national-ovarian-cancer-coalition-ma-chapter-87880",
+        "button-text": "Give to Rodney",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 5,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Rodney S. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Rodney S.",
+        "slug": "rodney"
+      }
+    },
+    {
+      "id": "679a1fdfdc99f708938933dd",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T10:56:11.950Z",
+      "createdOn": "2025-01-29T12:32:31.670Z",
+      "isArchived": false,
+      "isDraft": true,
+      "fieldData": {
+        "modal-id": null,
+        "thumnail-image": {
+          "fileId": "6808de8263be23921ba06ad9",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808de8263be23921ba06ad9_Rayna_B_748x440-sml.jpg",
+          "alt": null
+        },
+        "category-2": null,
+        "foundation-name": null,
+        "image-alt-text": "Rayna Burke training on an indoor track for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "slider-paragraph": "Rayna ran for Stride for Stride, an organization that helps make marathons accessible. She aims to help remove barriers for others to embrace running and healthy lifestyles.",
+        "slider-learn-more-link": null,
+        "slider-button": "https://www.givengain.com/project/rayna-raising-funds-for-stride-for-stride-85238",
+        "button-text": "Give to Rayna",
+        "cta-aria-label": null,
+        "learn-more-text": null,
+        "order-number": 6,
+        "modal-paragraph": null,
+        "modal-runner-image": null,
+        "modal-image-1": null,
+        "modal-image-2": null,
+        "modal-aria-label": "Open Rayna B. modal",
+        "project-id": null,
+        "modal-image-citation": null,
+        "filter-categories": null,
+        "name": "Rayna B.",
+        "slug": "rayna"
+      }
+    }
+  ]
+}

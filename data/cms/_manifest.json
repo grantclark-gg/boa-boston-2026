@@ -1,0 +1,28 @@
+{
+  "siteId": "67861cd6c638ac32bd004add",
+  "siteName": "130th Boston Marathon Presented by Bank of America",
+  "exportedAt": "2026-08-25T09:38:07.633Z",
+  "collections": [
+    {
+      "id": "6798f3e029869a433912303f",
+      "displayName": "Donations",
+      "slug": "donations",
+      "file": "donations.json",
+      "itemCount": 4
+    },
+    {
+      "id": "679a1fae2b0eade016260cfe",
+      "displayName": "Runners",
+      "slug": "runner",
+      "file": "runner.json",
+      "itemCount": 34
+    },
+    {
+      "id": "69a7f2cc826f1f1e57d1b3b6",
+      "displayName": "Filter Categories",
+      "slug": "filter-categories",
+      "file": "filter-categories.json",
+      "itemCount": 6
+    }
+  ]
+}

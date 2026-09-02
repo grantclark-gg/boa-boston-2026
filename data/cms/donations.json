@@ -1,0 +1,317 @@
+{
+  "collectionId": "6798f3e029869a433912303f",
+  "displayName": "Donations",
+  "slug": "donations",
+  "items": [
+    {
+      "id": "698b003923f0f83b0fe8875b",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-17T15:30:12.487Z",
+      "lastUpdated": "2026-04-17T15:30:02.977Z",
+      "createdOn": "2026-02-10T09:54:01.127Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "video": {
+          "url": "https://vimeo.com/1166254423/ea5b89057a?fl=tl&fe=ec",
+          "metadata": {
+            "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1166254423%3Fh%3Dea5b89057a%26app_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1166254423%2Fea5b89057a&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2123826914-081690190c007af55c8423cf6ee9f68d2f90d400ec4e497a5e58d9a5026781b2-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo\" width=\"1920\" height=\"1080\" scrolling=\"no\" title=\"Vimeo embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
+            "type": "video",
+            "title": "Jake - 2026",
+            "width": 1920,
+            "height": 1080,
+            "aspectRatio": 0,
+            "author_name": "GivenGain Developers",
+            "description": "This is \"Jake - 2026\" by GivenGain Developers on Vimeo, the home for high quality videos and the people who love them.",
+            "provider_name": "Vimeo",
+            "thumbnail_url": "https://i.vimeocdn.com/video/2123826914-081690190c007af55c8423cf6ee9f68d2f90d400ec4e497a5e58d9a5026781b2-d_1280?region=us"
+          }
+        },
+        "vimeo-id": "1166254423",
+        "vimeo-player-id": "ea5b89057a",
+        "foundation": "Boston Children’s Hospital",
+        "paragraph": "After losing his first 2 children, Jake ran to prevent other families from the heartbreak of losing a child.",
+        "learn-more-link-text": null,
+        "learn-more-link": "https://www.givengain.com/project/jacob-raising-funds-for-boston-childrens-hospital-114861",
+        "target-text": "Target: $20,000 Current amount raised:",
+        "progress-image": {
+          "fileId": "679923b9c80f4acff479d2ae",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/679923b9c80f4acff479d2ae_amount%20slider.webp",
+          "alt": null
+        },
+        "donation-link-text": null,
+        "donation-button": "https://www.givengain.com/project/jacob-raising-funds-for-boston-childrens-hospital-114861",
+        "thumbnail-image": {
+          "fileId": "6808da0682320cff7cdc6712",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808da0682320cff7cdc6712_martin-quinn-1156x1400-sml.webp",
+          "alt": null
+        },
+        "image-alt-text": "Jake training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "project-id": "114861",
+        "slider-slot-1---image": {
+          "fileId": "699853a1041100b371c39e4e",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853a1041100b371c39e4e_jake-slider-img-1.webp",
+          "alt": null
+        },
+        "slider-slot-2---image": {
+          "fileId": "699853a5983001be25881831",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853a5983001be25881831_jake-slider-img-2.webp",
+          "alt": null
+        },
+        "slider-slot-3---image": {
+          "fileId": "699853a8a24d277358759bcc",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853a8a24d277358759bcc_jake-slider-img-3.webp",
+          "alt": null
+        },
+        "slider-slot-4---image": {
+          "fileId": "699853ac14eff869446c54e5",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853ac14eff869446c54e5_jake-slider-img-4.webp",
+          "alt": null
+        },
+        "video-link": "https://ss-webflow.b-cdn.net/GivenGain/Site%20Carousel%20Animation%20Jake%20Option%201.mp4",
+        "slider---quote": "This will give me the purpose to heal. To be able to raise money in my kids' honor.",
+        "slider---quote-author": "- Jake F.",
+        "slider---quote-organisation": "Fundraising Athlete",
+        "cta-text": "Help Jake's cause",
+        "cta-id": "jake-cause",
+        "cta-aria-label": "Help support Jake’s cause (opens in a new tab)",
+        "slider-arrow-id-right": "jake-right-click",
+        "slider-arrow-id-left": "jake-left-click",
+        "slider-1-alt-text": null,
+        "slider-2-alt-text": null,
+        "slider-3-alt-text": null,
+        "slider-4-alt-text": null,
+        "name": "Jake ran so every child has a chance.",
+        "slug": "jake-is-running-so-every-child-has-a-chance"
+      }
+    },
+    {
+      "id": "6798f3fb10d90ded7f6b584c",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": "2026-04-16T09:49:55.073Z",
+      "lastUpdated": "2026-04-16T09:49:48.342Z",
+      "createdOn": "2025-01-28T15:12:59.261Z",
+      "isArchived": false,
+      "isDraft": false,
+      "fieldData": {
+        "video": {
+          "url": "https://vimeo.com/1166256618/f982765a4e?share=copy&fl=sv&fe=ci",
+          "metadata": {
+            "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1166256618%3Fh%3Df982765a4e%26app_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1166256618%2Ff982765a4e&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2123829944-459b1e60399b5a0284b7f19117fcfdd6b3b1fd8aa86cef8a9381a5713c2f8877-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo\" width=\"1920\" height=\"1080\" scrolling=\"no\" title=\"Vimeo embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
+            "type": "video",
+            "title": "Tesa - 2026",
+            "width": 1920,
+            "height": 1080,
+            "aspectRatio": 0,
+            "author_name": "GivenGain Developers",
+            "description": "This is \"Tesa - 2026\" by GivenGain Developers on Vimeo, the home for high quality videos and the people who love them.",
+            "provider_name": "Vimeo",
+            "thumbnail_url": "https://i.vimeocdn.com/video/2123829944-459b1e60399b5a0284b7f19117fcfdd6b3b1fd8aa86cef8a9381a5713c2f8877-d_1280?region=us"
+          }
+        },
+        "vimeo-id": "1166256618",
+        "vimeo-player-id": "f982765a4e",
+        "foundation": "Achilles International",
+        "paragraph": "Zach lost his legs in combat. Now he and his wife Tesa are showing the world what resilience looks like. And helping others survive and thrive together.",
+        "learn-more-link-text": null,
+        "learn-more-link": "https://www.givengain.com/project/tesa-and-zach-raising-funds-for-achilles-international-boston-114199",
+        "target-text": "Target: $20,000 Current amount raised:",
+        "progress-image": {
+          "fileId": "679923b9c80f4acff479d2ae",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/679923b9c80f4acff479d2ae_amount%20slider.webp",
+          "alt": null
+        },
+        "donation-link-text": null,
+        "donation-button": "https://www.givengain.com/project/tesa-and-zach-raising-funds-for-achilles-international-boston-114199",
+        "thumbnail-image": {
+          "fileId": "6808da0682320cff7cdc6712",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808da0682320cff7cdc6712_martin-quinn-1156x1400-sml.webp",
+          "alt": null
+        },
+        "image-alt-text": "Tesa training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "project-id": "114199",
+        "slider-slot-1---image": {
+          "fileId": "699853cdd4278e2ea172be1a",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853cdd4278e2ea172be1a_tesa-slider-img-1.webp",
+          "alt": null
+        },
+        "slider-slot-2---image": {
+          "fileId": "699853d0f0037b91471c8713",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853d0f0037b91471c8713_tesa-slider-img-2.webp",
+          "alt": null
+        },
+        "slider-slot-3---image": {
+          "fileId": "699853d83c1f227553f31627",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853d83c1f227553f31627_tesa-slider-img-3.webp",
+          "alt": null
+        },
+        "slider-slot-4---image": {
+          "fileId": "699853e3717873d1aa89ef61",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/699853e3717873d1aa89ef61_tesa-slider-img-4.webp",
+          "alt": null
+        },
+        "video-link": "https://ss-webflow.b-cdn.net/GivenGain/Tesazach%20Broadcast%2030%2016X9%20Rev(1).mp4",
+        "slider---quote": "When I run, I think of the lifetime of care adaptive athletes need to chase their dreams. ",
+        "slider---quote-author": "- Tesa S.",
+        "slider---quote-organisation": "Fundraising Athlete",
+        "cta-text": "Help Tesa & Zach’s cause",
+        "cta-id": "tesa-cause",
+        "cta-aria-label": "Help support Tesa & Zach’s cause (opens in a new tab)",
+        "slider-arrow-id-right": "tesa-right-click",
+        "slider-arrow-id-left": "tesa-left-click",
+        "slider-1-alt-text": null,
+        "slider-2-alt-text": null,
+        "slider-3-alt-text": null,
+        "slider-4-alt-text": null,
+        "name": "Tesa & Zach ran to redefine what’s possible.",
+        "slug": "tesa"
+      }
+    },
+    {
+      "id": "6798f3fb10d90ded7f6b584a",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T12:32:38.432Z",
+      "createdOn": "2025-01-28T15:12:59.261Z",
+      "isArchived": true,
+      "isDraft": true,
+      "fieldData": {
+        "video": {
+          "url": "https://player.vimeo.com/video/1060502849?h=4402819fc3&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&texttrack=en",
+          "metadata": {
+            "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1060502849%3Fh%3D4402819fc3%26app_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1060502849%3Fh%3D4402819fc3&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1987057573-7746136c65272f6dfb91ef0fc212a598d007e70ce3c5f8f7972576c62027b3c6-d_1280&autoplay=1&type=text%2Fhtml&schema=vimeo\" width=\"1920\" height=\"1080\" scrolling=\"no\" title=\"Vimeo embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
+            "type": "video",
+            "title": "Anne",
+            "width": 1920,
+            "height": 1080,
+            "aspectRatio": 0,
+            "author_name": "GivenGain Developers",
+            "provider_name": "Vimeo",
+            "thumbnail_url": "https://i.vimeocdn.com/video/1987057573-7746136c65272f6dfb91ef0fc212a598d007e70ce3c5f8f7972576c62027b3c6-d_1280"
+          }
+        },
+        "vimeo-id": null,
+        "vimeo-player-id": null,
+        "foundation": null,
+        "paragraph": "As a stage IV breast cancer patient, Anne defied the odds by running the Boston Marathon. Her journey has been transformed by treatments from Dana-Farber Cancer Institute, where she is an active member of the Young and Strong metastatic breast cancer group. Celebrating 8 years of resilience, Anne ran to raise funds for cancer research, hoping to give others the chance at a longer, healthier life.",
+        "learn-more-link-text": null,
+        "learn-more-link": null,
+        "target-text": "Target: $30000 Current amount raised:",
+        "progress-image": {
+          "fileId": "6799251d1ff392d8d67afe15",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6799251d1ff392d8d67afe15_amount%20slider%20(1).png",
+          "alt": null
+        },
+        "donation-link-text": "Give now to Anne",
+        "donation-button": "https://www.givengain.com/project/anne-raising-funds-for-dana-farber-cancer-institute-94559",
+        "thumbnail-image": {
+          "fileId": "6808da1e7b09c443a66b4038",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808da1e7b09c443a66b4038_annekeane-sml.jpg",
+          "alt": null
+        },
+        "image-alt-text": "Anne Keane training outdoors for the Boston Marathon. Support her fundraising journey with the Bank of America.",
+        "project-id": "94559",
+        "slider-slot-1---image": {
+          "fileId": "6978b913f2533de5eb5b5bd8",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b913f2533de5eb5b5bd8_slider-frame-01.png",
+          "alt": null
+        },
+        "slider-slot-2---image": {
+          "fileId": "6978b91731b8354594955686",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b91731b8354594955686_slider-frame-02.png",
+          "alt": null
+        },
+        "slider-slot-3---image": {
+          "fileId": "6978b91c4e7d0557d0f20c08",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b91c4e7d0557d0f20c08_slider-frame-03.png",
+          "alt": null
+        },
+        "slider-slot-4---image": {
+          "fileId": "6978b920bc6afe166fdbc246",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6978b920bc6afe166fdbc246_slider-frame-04.png",
+          "alt": null
+        },
+        "video-link": null,
+        "slider---quote": "When I run, I think of the lifetime care adaptive athletes need to chase their dreams. ",
+        "slider---quote-author": "-Tesa S.",
+        "slider---quote-organisation": "Fundraising Athlete",
+        "cta-text": null,
+        "cta-id": null,
+        "cta-aria-label": null,
+        "slider-arrow-id-right": null,
+        "slider-arrow-id-left": null,
+        "slider-1-alt-text": null,
+        "slider-2-alt-text": null,
+        "slider-3-alt-text": null,
+        "slider-4-alt-text": null,
+        "name": "Thriving even with cancer",
+        "slug": "anne"
+      }
+    },
+    {
+      "id": "6798f3fb10d90ded7f6b5848",
+      "cmsLocaleId": "6798f3df73e21f7bcc68c821",
+      "lastPublished": null,
+      "lastUpdated": "2026-02-20T12:32:38.427Z",
+      "createdOn": "2025-01-28T15:12:59.260Z",
+      "isArchived": true,
+      "isDraft": true,
+      "fieldData": {
+        "video": {
+          "url": "https://player.vimeo.com/video/1059687108?h=2bb6d8ad21&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&texttrack=en",
+          "metadata": {
+            "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1059687108%3Fh%3D2bb6d8ad21%26app_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1059687108%3Fh%3D2bb6d8ad21&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1986087011-e60f21a52cebe8558e82d88afc6c13c5eed8a6add780104a2cc5831bb0486bec-d_1280&autoplay=1&type=text%2Fhtml&schema=vimeo\" width=\"1920\" height=\"1080\" scrolling=\"no\" title=\"Vimeo embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
+            "type": "video",
+            "title": "Ara",
+            "width": 1920,
+            "height": 1080,
+            "aspectRatio": 0,
+            "author_name": "GivenGain Developers",
+            "provider_name": "Vimeo",
+            "thumbnail_url": "https://i.vimeocdn.com/video/1986087011-e60f21a52cebe8558e82d88afc6c13c5eed8a6add780104a2cc5831bb0486bec-d_1280"
+          }
+        },
+        "vimeo-id": null,
+        "vimeo-player-id": null,
+        "foundation": null,
+        "paragraph": "After his mother passed away from a heart attack, Ara struggled with grief and overeating. Months away from becoming a dad, he felt his mom urging him to take better care of himself. As part of his journey, Ara ran the Boston Marathon to benefit the American Heart Association and inspire healthier lifestyles.",
+        "learn-more-link-text": null,
+        "learn-more-link": null,
+        "target-text": "Target: $5,500 Current amount raised: $5,500",
+        "progress-image": {
+          "fileId": "679923b9c80f4acff479d2ae",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/679923b9c80f4acff479d2ae_amount%20slider.png",
+          "alt": null
+        },
+        "donation-link-text": "Give now to Ara",
+        "donation-button": "https://www.givengain.com/project/ara-raising-funds-for-american-heart-association-94085",
+        "thumbnail-image": {
+          "fileId": "6808da379cbc248d968c5bd6",
+          "url": "https://cdn.prod.website-files.com/6798f3df73e21f7bcc68c822/6808da379cbc248d968c5bd6_ara-sml.jpg",
+          "alt": null
+        },
+        "image-alt-text": "Ara Ispentchian training outdoors for the Boston Marathon. Support his fundraising journey with the Bank of America.",
+        "project-id": "94085",
+        "slider-slot-1---image": null,
+        "slider-slot-2---image": null,
+        "slider-slot-3---image": null,
+        "slider-slot-4---image": null,
+        "video-link": null,
+        "slider---quote": null,
+        "slider---quote-author": null,
+        "slider---quote-organisation": null,
+        "cta-text": null,
+        "cta-id": null,
+        "cta-aria-label": null,
+        "slider-arrow-id-right": null,
+        "slider-arrow-id-left": null,
+        "slider-1-alt-text": null,
+        "slider-2-alt-text": null,
+        "slider-3-alt-text": null,
+        "slider-4-alt-text": null,
+        "name": "In loving memory of my mom",
+        "slug": "ara"
+      }
+    }
+  ]
+}
