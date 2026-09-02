@@ -40,8 +40,51 @@ window.__cmsReady = (async function renderCms() {
     if (empty) empty.style.display = "none";
   }
 
+  function formatMoney(amount, currency) {
+    try {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: currency || "USD",
+        maximumFractionDigits: 0,
+      }).format(amount);
+    } catch {
+      return `${currency || ""} ${Math.round(amount)}`.trim();
+    }
+  }
+
+  // Replaces the embedded GivenGain donation-progress iframe with real
+  // fetched totals (data/cms/givengain-totals.json). Falls back to leaving
+  // the iframe untouched if no total was fetched for this project.
+  function renderProgress(container, projectId, totalsByProjectId, name) {
+    const embedWrap = container && container.querySelector(".w-embed.w-iframe");
+    const total = projectId && totalsByProjectId.get(String(projectId));
+    if (!embedWrap || !total) return;
+
+    const pct = total.target > 0 ? Math.min(100, (total.amountRaised / total.target) * 100) : 0;
+
+    const wrap = document.createElement("div");
+    wrap.className = "gg-progress";
+    wrap.setAttribute("role", "group");
+    wrap.setAttribute("aria-label", `Donation progress for ${name || ""}`);
+    wrap.style.cssText = "margin: 8px 0;";
+
+    const bar = document.createElement("div");
+    bar.style.cssText = "background: rgba(0,0,0,0.08); border-radius: 999px; height: 8px; overflow: hidden;";
+    const fill = document.createElement("div");
+    fill.style.cssText = `background: currentColor; height: 100%; width: ${pct}%;`;
+    bar.appendChild(fill);
+
+    const text = document.createElement("div");
+    text.style.cssText = "font-size: 0.85em; margin-top: 6px;";
+    text.textContent = `${formatMoney(total.amountRaised, total.currency)} raised of ${formatMoney(total.target, total.currency)} goal`;
+
+    wrap.appendChild(bar);
+    wrap.appendChild(text);
+    embedWrap.replaceWith(wrap);
+  }
+
   // ---- Donations carousel -------------------------------------------------
-  function renderDonations(items) {
+  function renderDonations(items, totalsByProjectId) {
     const list = document.querySelector(".donation_block_wrapper .w-dyn-list");
     const itemsWrap = list && list.querySelector(".w-dyn-items");
     const template = itemsWrap && itemsWrap.querySelector(".donation-collection-item");
@@ -84,6 +127,7 @@ window.__cmsReady = (async function renderCms() {
         progressIframe.src = `https://www.givengain.com/widgets/project/raised?id=${f["project-id"]}&style=boa`;
         progressIframe.title = `Donation progress for ${f.name || ""}`;
       }
+      renderProgress(node.querySelector(".donation_profile_block"), f["project-id"], totalsByProjectId, f.name);
 
       const cta = node.querySelector(".donation_profile_block .button_cta");
       if (cta) {
@@ -125,7 +169,7 @@ window.__cmsReady = (async function renderCms() {
   }
 
   // ---- Runner cards + modals ----------------------------------------------
-  function renderRunners(items, categoryById) {
+  function renderRunners(items, categoryById, totalsByProjectId) {
     const list = document.querySelector(".runner_collection-list-wrapper");
     const itemsWrap = list && list.querySelector(".runner_collection-list");
     const template = itemsWrap && itemsWrap.querySelector(".runner_collection-item");
@@ -159,6 +203,7 @@ window.__cmsReady = (async function renderCms() {
         progressIframe.src = `https://www.givengain.com/widgets/project/raised?id=${f["project-id"]}&style=boa&runner=secondary`;
         progressIframe.title = `Donation progress for ${f.name || ""}`;
       }
+      renderProgress(node.querySelector(".runner_text-wrapper"), f["project-id"], totalsByProjectId, f.name);
 
       const categoryWrap = node.querySelector(".hide.w-dyn-list");
       const categoryItemsWrap = categoryWrap && categoryWrap.querySelector(".w-dyn-items");
@@ -201,19 +246,21 @@ window.__cmsReady = (async function renderCms() {
   }
 
   try {
-    const [donations, runners, filterCategories] = await Promise.all([
+    const [donations, runners, filterCategories, givengainTotals] = await Promise.all([
       loadJson("donations.json"),
       loadJson("runner.json"),
       loadJson("filter-categories.json"),
+      loadJson("givengain-totals.json").catch(() => ({ totals: {} })),
     ]);
 
     const categoryById = new Map(
       filterCategories.items.map((item) => [item.id, item.fieldData])
     );
+    const totalsByProjectId = new Map(Object.entries(givengainTotals.totals || {}));
 
     renderFilterOptions(filterCategories.items);
-    renderDonations(donations.items);
-    renderRunners(runners.items, categoryById);
+    renderDonations(donations.items, totalsByProjectId);
+    renderRunners(runners.items, categoryById, totalsByProjectId);
   } catch (err) {
     console.error("CMS render failed:", err);
   }
